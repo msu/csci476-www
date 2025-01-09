@@ -1,4 +1,4 @@
-site_name: "CSCI 476: Computer Security"
+site_name: "CSCI 476: Introduction to Computer Security"
 # site_url: "http://localhost:8080/"
 site_url: "https://cs.montana.edu/revelle/courses/csci476/"
 
@@ -10,17 +10,6 @@ theme:
 
 nav:
   - Home: 'index.md'
-  - Labs:
-    - 'Lab 1': 'labs/lab_01.md'
-    - 'Lab 2': 'labs/lab_02.md'
-    - 'Lab 3': 'labs/lab_03.md'
-    - 'Lab 4': 'labs/lab_04.md'
-    - 'Lab 5': 'labs/lab_05.md'
-    - 'Lab 6': 'labs/lab_06.pdf'
-    - 'Lab 7': 'labs/lab_07.md'
-    - 'Lab 8': 'labs/lab_08.md'
-    - 'Lab 9': 'labs/lab_09.md'
-  - Research Project: 'research_project.md'
 
 extra_css:
   - style.css
