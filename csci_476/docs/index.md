@@ -1,8 +1,6 @@
-# Computer Security
+# Introduction to Computer Security
 
-## Introduction
-
-Welcome to the spring 2024 offering of CSCI 476! This class provides a hands-on introduction to various computer security topics.
+Welcome to the spring 2025 offering of CSCI 476! This class provides a hands-on introduction to various computer security topics.
 
 ## Class Time and Location
 
@@ -14,16 +12,17 @@ By the end of this course, students should:
 
 - Understand the principles of computer security.
 - Understand a variety of relevant vulnerabilities, attacks, and mitigations.
-- Be familiar with the software, network, and cryptography aspects of computer security.
+- Be familiar with the software, web, network, and cryptography aspects of computer security.
 - Be able to develop a threat model, assess potential security weaknesses, and think from the perspective of an attacker.
 - Be able to make technical decisions during development of software with security in mind.
 
 ## Acknowledgements
 
-Thank you to Reese Pearsall, Travis Peters, other MSU faculty, and previous CSCI 476 students that have helped develop this course.
+Thank you to Reese Pearsall, Travis Peters, and previous CSCI 476 students that have helped develop this course.
 
-The course slides used are based on slides developed by Reese Pearsall. The labs are based on the [SEED labs](https://seedsecuritylabs.org).
+Thank you to Yan Shoshitaishvili, Connor Nelson, and others that developed [pwn.college](https://pwn.college). This course makes extensive use of the challenges and structure they developed.
 
+The course slides used are based on slides developed by Reese Pearsall.
 
 ## Communication
 
@@ -37,39 +36,36 @@ You will want to join the `#476-general` and `#announcements` channels under the
 The instructor and TA can also be reached by email.
 
 - Prof. Matt Revelle: matthew.revelle@montana.edu
-- Nishu Nath: nishu.nath@student.montana.edu
+- Dillon Shaffer: dillon.shaffer@student.montana.edu
 
 I am often able to respond sooner, but please understand that sometimes I will be unable to respond to Discord messages and emails until the next business day.
 
 ## Readings
 
-The primary textbook is:
-
-- _Computer & Internet Security: A Hands-on Approach_ by Wenliang Du (3rd ed.)
-
-We will additionally review topical papers and articles.
+Any selected readings will be chosen from freely available sources.
 
 ## Office Hours
 
 My office is at Norm Asbjornson Hall 253A and my regular office hours are:
 
-- M: 1200–1300; W: 1200-1300, 1400-1500
+<!-- - M: 1200–1300; W: 1200-1300, 1400-1500 -->
+- TBD
 
 Please feel free to schedule an appointment with me outside of those hours.
 
 TA office hours are:
 
-- R: 1410–1610
+- TBD
 
 TA office hours are held at the Student Success Center located at Barnard Hall 259.
 
 ## Equipment
 
-We will use Ubuntu virtual machines (VMs) to run class labs. Students will receive instructions on how to use a VM to run the class lab environments.
+A computer with a web browser and Internet connection capable of accessing [pwn.college](https://pwn.college)'s remote desktop or VS Code interface.
 
 ## Content
 
-Lecture slides and reading assignments can be found in the class schedule table. Lab descriptions will be posted in the [labs table](index.md#labs).
+Lecture slides and any reading assignments can be found in the course schedule table. Assignment challenges will be made available throughout the semester at [https://pwn.college/csci476-s2025~29ccaab5/](https://pwn.college/csci476-s2025~29ccaab5/).
 
 ## Course Schedule
 
@@ -84,59 +80,45 @@ Class videos are available from the [class Panopto folder](https://montana.hoste
 ### <a name="labs"></a>Labs
 Name | Description | Posted Date | Due Date
 --- | --- | --- | ---
-Lab 1 | [setuid Programs & Environment Variables](labs/lab_01.md) | 2024 Jan 31 | 2024 Feb 11
-Lab 2 | [Shellshock](labs/lab_02.md) | 2024 Feb 09 | 2024 Feb 18
-Lab 3 | [Stack-based Buffer Overflow](labs/lab_03.md) | 2024 Feb 21 | 2024 Mar 4
-Lab 4 | [SQL Injection](labs/lab_04.md) | 2024 Mar 01 | 2024 Mar 10
-Lab 5 | [Cross-site Scripting](labs/lab_05.md) | 2024 Mar 18 | 2024 Mar <s>24</s> 25
-Lab 6 | [TCP/IP Attacks](labs/lab_06.pdf) | 2024 Mar 27 | 2024 Apr 02
-Lab 7 | [DNS Attacks](labs/lab_07.md) | 2024 Apr 05 | 2024 Apr 14
-Lab 8 | [Symmetric-Key Encryption](labs/lab_08.md) | 2024 Apr 12 | 2024 Apr 21
-Lab 9 | [MD5 Collisions](labs/lab_09.md) | 2024 Apr 22 | 2024 Apr 28
+Assignment 1 | Learning Linux | 2025 Jan 15 | 2025 Jan 23
+Assignment 2 | Access Control | 2025 Jan 24 | 2025 Jan 30
+Assignment 3 | Talking Web | 2025 Jan 31 | 2025 Feb 10
+Assignment 4 | Web Security | 2025 Feb 07 | 2025 Feb 24
+Assignment 5 | Network Security | 2025 Feb 24 | 2025 Mar 10
+Assignment 6 | Cryptography | 2025 Mar 10 | 2025 Mar 31
+Assignment 7 | Computing 101 | 2025 Mar 31 | 2025 Apr 07
+Assignment 8 | Reverse Engineering | 2025 Apr 07 | 2025 Apr 21
+Assignment 9 | Binary Exploitation | 2025 Apr 21 | 2025 May 08
 
-A separate page with instructions for each project will be provided as the projects are released.
-
-Source code for the labs are available from [this GitHub repository](https://github.com/drone29a/csci476-code).
-
-The Apporto login page is located at: [https://montanastate.apporto.com](https://montanastate.apporto.com).
-
-### Research Project
-The research project allows you to explore a security-related topic of your choice and either write a paper or give a presentation on your selected topic. You may choose any security-related topic but it must also be approved by the instructor. It is expected that research topics will either be different or significantly more in-depth than the topics covered in course lectures and labs.
-
-Research project submissions are due 2024 Apr 21. Please see the [research project page](research_project.md) for detailed information about project requirements.
-
-### Exams
-This course has a final exam taken in class. A single sheet of paper (no larger in area than A4 paper size, 8.27 in x 11.7 in) of notes is permitted for the final exam. The exam will include conceptual questions about topics covered throughout the semester.
-
-The final exam is schedule for May 6 at 4:00 to 5:50 p.m.
+Assignments will be available at: [https://pwn.college/csci476-s2025~29ccaab5/](https://pwn.college/csci476-s2025~29ccaab5/).
 
 ## Lab Work Days
-Scheduled classes will be used for both lectures and lab work days. We will meet on lab work days in the classroom and the instructor and/or TA will be available to answer questions about the lab.
+Scheduled classes will be used for both lectures and lab work days. We will meet on lab work days in the classroom and the instructor and/or TA will be available to answer questions about challenges.
 
 ## Collaboration Policy
 Students are encouraged to discuss course material and collaborate at a high level. All work is submitted and graded as an individual.
 
-When it comes to labs, you may:
+When it comes to challenges, you may:
 
 - Share ideas with other students in the class.
 - Help other students troubleshoot problems.
-- Give hints or provide textbook page numbers/slide numbers to students seeking help.
+- Give hints or provide references to slides and other course material to students seeking help.
 
 You may **not**:
 
 - Share your code and solutions with other students.
-- Submit solutions that you did not write.
-- Modify another student's solution and claim it as your own.
-- Share your report or solutions directly on Discord.
-
+- Obtain a flag on behalf of another student.
+- Submit flags that you did not find.
 
 
 ## Grading
-Percentage | Item | Description
---- | --- | ---
-70% | **Labs** | The labs are the primary assignments in this class. Labs are hands-on activities where you exploit the vulnerabilities discussed in lectures. There will be approximately nine labs in the course and each lab equally contributes to the overall grade.
-15% | **Research Project** | The research project allows you to explore a security-related topic of your choice.
-15% | **Final Exam** | The final exam is an in-class, cumulative exam.
+Grades are based on the completion of assignments. Each assignment contains many specific challenges which you will need to solve by finding and submitting a flag. The assignments are available on the [course's pwn.college dojo](https://pwn.college/csci476-s2025~29ccaab5).
+
+When you solve a challenge, you will be granted a unique string value which is called a flag. You will submit this flag one the pwn.college site in order to receive credit for solving that challenge.
+
+There will be an estimate number of nine total assignments released over time. Each assignment includes both a checkpoint grade and a completion grade. Assignment checkpoints are due a week after the assignment is released and are worth 30% of the overall assignment grade. If you have solved 30% of the assignment challenges, you will receive credit for the checkpoint.
+
+The remaining 70% of the assignment grade is based on overall completion of the challenges. That portion of the grade is computed based on the total number of challenges completed from the total number of challenges in the assignment. E.g., if an assignment includes a total of 60 challenges and you complete 50 of the challenges, you will receive and 83% (50/60) for that portion of your assignment grade. If you earned the checkpoint credit and finished 50/60 challenges overall, your grade for the assignment would be 100\*0.3 (checkpoint) + 83\*0.7 (completion) = 88.1.
 
 ## Grading Scale
 - 93+: A
@@ -154,13 +136,7 @@ Percentage | Item | Description
 ## Late Assignment Policy
 Assignments are due end-of-day in the [Anywhere on Earth (AoE)](https://time.is/Anywhere_on_Earth) time zone for the posted due date. Before March 10, Mountain Time is 5 hours behind AoE; after March 10, Mountain is 6 hours behind AoE. If an assignment is due end-of-day March 8 AoE, then it is due March 9, 4:59 AM Mountain Time. If it is due end-of-day March 11 AoE, then it is due March 12, 5:59 AM Mountain Time.
 
-Assignments can be submitted up to 48 hours after the deadline but will receive a late penalty. All late lab reports will be penalized unless you use a late pass. Every student is granted a single late pass which can be used to remove the late submission penalty for a lab report. Late passes can only be used with lab reports and not the research project.
-
-Time | Penalty
---- | ---
-<= 24 hours | 25%
-<= 48 hours | 50%
-> 48 hours | 100% (no credit)
+Challenges can be completed after the due date but will receive a 50% late penalty.
 
 ## Academic Misconduct
 Academic integrity is critical in education and scientific research.
