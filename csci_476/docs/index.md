@@ -20,9 +20,7 @@ By the end of this course, students should:
 
 Thank you to Reese Pearsall, Travis Peters, and previous CSCI 476 students that have helped develop this course.
 
-Thank you to Yan Shoshitaishvili, Connor Nelson, and others that developed [pwn.college](https://pwn.college). This course makes extensive use of the challenges and structure they developed.
-
-The course slides used are based on slides developed by Reese Pearsall.
+Thank you to Yan Shoshitaishvili, Connor Nelson, and others that developed the *Intro to Cybersecurity* and *CSE 365* [pwn.college](https://pwn.college) dojos. This course makes extensive use of the corresponding challenges and structure.
 
 ## Communication
 
