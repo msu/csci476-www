@@ -1,6 +1,6 @@
 Date | Topic | Reading 
  --- | --- | ---
-2025 Jan 15 (W) | Course Introduction | 
+2025 Jan 15 (W) | Course Introduction ([slides](slides/course_intro.pdf)) | Syllabus (this page)
 2025 Jan 17 (F) | Linux | 
 2025 Jan 20 (M) | Martin Luther King Jr. Day |
 2025 Jan 22 (W) | Linux | 

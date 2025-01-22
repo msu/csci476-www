@@ -27,14 +27,14 @@ Thank you to Yan Shoshitaishvili, Connor Nelson, and others that developed the *
 Discord will be used for course announcements and discussions outside of class. Announcements will also be posted to Brightspace. Please ask any general course questions in the course Discord channel. This will provide an opportunity for the instructor, TA, and other classmates to answer and for the response to be shared with all.
 
 Use this link to join the server: [https://discord.gg/FuVs76gYKp](https://discord.gg/FuVs76gYKp).
-Once you've joined, you'll need to sign up to receive notifications. You can do this by going to the #role-spam channel and entering the command: `!join-476`.
+Once you've joined, you'll need to sign up to receive notifications. You can do this by going to the `#role-spam` channel and entering the command: `!join-476`.
 
 You will want to join the `#476-general` and `#announcements` channels under the `CSCI-476-COMPUTER-SECURITY` category.
 
 The instructor and TA can also be reached by email.
 
-- Prof. Matt Revelle: matthew.revelle@montana.edu
-- Dillon Shaffer: dillon.shaffer@student.montana.edu
+- Prof. Matt Revelle: [matthew.revelle@montana.edu](mailto:matthew.revelle@montana.edu)
+- Dillon Shaffer: [dillon.shaffer@student.montana.edu](mailto:dillon.shaffer@student.montana.edu)
 
 I am often able to respond sooner, but please understand that sometimes I will be unable to respond to Discord messages and emails until the next business day.
 
@@ -47,13 +47,13 @@ Any selected readings will be chosen from freely available sources.
 My office is at Norm Asbjornson Hall 253A and my regular office hours are:
 
 <!-- - M: 1200–1300; W: 1200-1300, 1400-1500 -->
-- TBD
+- MW: 1330-1500
 
 Please feel free to schedule an appointment with me outside of those hours.
 
 TA office hours are:
 
-- TBD
+- TR: 1000-1200
 
 TA office hours are held at the Student Success Center located at Barnard Hall 259.
 
@@ -71,14 +71,14 @@ Please note the schedule may be adjusted during the semester as needed.
 
 ### Classes
 
-Class videos are available from the [class Panopto folder](https://montana.hosted.panopto.com/Panopto/Pages/Sessions/List.aspx?folderID=03ebd14f-cd0c-42fd-a5de-b0fb00034a62).
+Class videos are available from the [class Panopto folder](https://montana.hosted.panopto.com/Panopto/Pages/Sessions/List.aspx?folderID=f378a2ea-7b99-4b89-816c-b2650164e01e).
 
 {% include 'includes/table.md' %}
 
 ### <a name="labs"></a>Labs
 Name | Description | Posted Date | Due Date
 --- | --- | --- | ---
-Assignment 1 | Learning Linux | 2025 Jan 15 | 2025 Jan 23
+Assignment 1 | Learning Linux | 2025 Jan 15 | 2025 Jan 27
 Assignment 2 | Access Control | 2025 Jan 24 | 2025 Jan 30
 Assignment 3 | Talking Web | 2025 Jan 31 | 2025 Feb 10
 Assignment 4 | Web Security | 2025 Feb 07 | 2025 Feb 24
@@ -90,8 +90,8 @@ Assignment 9 | Binary Exploitation | 2025 Apr 21 | 2025 May 08
 
 Assignments will be available at: [https://pwn.college/csci476-s2025~29ccaab5/](https://pwn.college/csci476-s2025~29ccaab5/).
 
-## Lab Work Days
-Scheduled classes will be used for both lectures and lab work days. We will meet on lab work days in the classroom and the instructor and/or TA will be available to answer questions about challenges.
+## Challenge Work Days
+Scheduled classes will be used for both lectures and challenge work days. We will meet on challenge work days in the classroom and the instructor and/or TA will be available to answer questions about challenges.
 
 ## Collaboration Policy
 Students are encouraged to discuss course material and collaborate at a high level. All work is submitted and graded as an individual.
@@ -132,7 +132,7 @@ The remaining 70% of the assignment grade is based on overall completion of the 
 - 60: D-
 
 ## Late Assignment Policy
-Assignments are due end-of-day in the [Anywhere on Earth (AoE)](https://time.is/Anywhere_on_Earth) time zone for the posted due date. Before March 10, Mountain Time is 5 hours behind AoE; after March 10, Mountain is 6 hours behind AoE. If an assignment is due end-of-day March 8 AoE, then it is due March 9, 4:59 AM Mountain Time. If it is due end-of-day March 11 AoE, then it is due March 12, 5:59 AM Mountain Time.
+Assignments are due end-of-day in the [Anywhere on Earth (AoE)](https://time.is/Anywhere_on_Earth) time zone for the posted due date. Before March 9, Mountain Time is 5 hours behind AoE; after March 9, Mountain Time is 6 hours behind AoE. If an assignment is due end-of-day March 1 AoE, then it is due the next day (March 2) at 4:59 AM Mountain Time. If it is due end-of-day March 20 AoE, then it is due the next day (March 21) at 5:59 AM Mountain Time.
 
 Challenges can be completed after the due date but will receive a 50% late penalty.
 
