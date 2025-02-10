@@ -75,18 +75,18 @@ Class videos are available from the [class Panopto folder](https://montana.hoste
 
 {% include 'includes/table.md' %}
 
-### <a name="labs"></a>Labs
-Name | Description | Posted Date | Due Date
---- | --- | --- | ---
-Assignment 1 | Learning Linux | 2025 Jan 15 | 2025 Jan 27
-Assignment 2 | Access Control | 2025 Jan 24 | 2025 Jan 30
-Assignment 3 | Talking Web | 2025 Jan 31 | 2025 Feb 10
-Assignment 4 | Web Security | 2025 Feb 07 | 2025 Feb 24
-Assignment 5 | Network Security | 2025 Feb 24 | 2025 Mar 10
-Assignment 6 | Cryptography | 2025 Mar 10 | 2025 Mar 31
-Assignment 7 | Computing 101 | 2025 Mar 31 | 2025 Apr 07
-Assignment 8 | Reverse Engineering | 2025 Apr 07 | 2025 Apr 21
-Assignment 9 | Binary Exploitation | 2025 Apr 21 | 2025 May 08
+### <a name="assignments"></a>Assignments
+Name | Description | Posted Date | Checkpoint Due Date | Due Date
+--- | --- | --- | --- | ---
+Assignment 1 | Learning Linux | 2025 Jan 15 | 2025 Jan 22 | 2025 Jan 27
+Assignment 2 | Access Control | 2025 Jan 24 | 2025 Jan 30 | 2025 Jan 30
+Assignment 3 | Talking Web | 2025 Jan 31 | 2025 Feb 07 | 2025 Feb 10
+Assignment 4 | Web Security | 2025 Feb 07 | 2025 Feb 14 | 2025 Feb 24
+Assignment 5 | Network Security | 2025 Feb 24 | 2025 Mar 03 | 2025 Mar 10
+Assignment 6 | Cryptography | 2025 Mar 10 | 2025 Mar 17 | 2025 Mar 31
+Assignment 7 | Computing 101 | 2025 Mar 31 | 2025 Apr 07 | 2025 Apr 07
+Assignment 8 | Reverse Engineering | 2025 Apr 07 | 2025 Apr 14 | 2025 Apr 21
+Assignment 9 | Binary Exploitation | 2025 Apr 21 | 2025 Apr 28 | 2025 May 08
 
 Assignments will be available at: [https://pwn.college/csci476-s2025~29ccaab5/](https://pwn.college/csci476-s2025~29ccaab5/).
 
