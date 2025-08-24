@@ -2,3 +2,4 @@ site/
 *~
 .DS_Store
 csci_476/docs/slides/
+.python-version
