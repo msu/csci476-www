@@ -1,6 +1,6 @@
 # Introduction to Computer Security
 
-Welcome to the spring 2025 offering of CSCI 476! This class provides a hands-on introduction to various computer security topics.
+Welcome to the Spring 2026 offering of CSCI 476! This class provides a hands-on introduction to various computer security topics.
 
 ## Class Time and Location
 
@@ -24,19 +24,15 @@ Thank you to Yan Shoshitaishvili, Connor Nelson, and others that developed the *
 
 ## Communication
 
-Discord will be used for course announcements and discussions outside of class. Announcements will also be posted to Brightspace. Please ask any general course questions in the course Discord channel. This will provide an opportunity for the instructor, TA, and other classmates to answer and for the response to be shared with all.
+Discord will be used for class discussions outside of the classroom. You will want to join the `#csci-476-computer-security` channel. Please ask general course questions in the course Discord channel. This will provide an opportunity for the instructor, TA, and other classmates to answer and for the response to be shared with all.
 
 Use this link to join the server: [https://discord.gg/FuVs76gYKp](https://discord.gg/FuVs76gYKp).
 Once you've joined, you'll need to sign up to receive notifications. You can do this by going to the `#role-spam` channel and entering the command: `!join-476`.
 
-You will want to join the `#476-general` and `#announcements` channels under the `CSCI-476-COMPUTER-SECURITY` category.
-
 The instructor and TA can also be reached by email.
 
 - Prof. Matt Revelle: [matthew.revelle@montana.edu](mailto:matthew.revelle@montana.edu)
-- Dillon Shaffer: [dillon.shaffer@student.montana.edu](mailto:dillon.shaffer@student.montana.edu)
-
-I am often able to respond sooner, but please understand that sometimes I will be unable to respond to Discord messages and emails until the next business day.
+- TA: TBD
 
 ## Readings
 
@@ -53,7 +49,7 @@ Please feel free to schedule an appointment with me outside of those hours.
 
 TA office hours are:
 
-- TR: 1000-1200
+- TBD
 
 TA office hours are held at the Student Success Center located at Barnard Hall 259.
 
@@ -63,7 +59,7 @@ A computer with a web browser and Internet connection capable of accessing [pwn.
 
 ## Content
 
-Lecture slides and any reading assignments can be found in the course schedule table. Assignment challenges will be made available throughout the semester at [https://pwn.college/csci476-s2025~29ccaab5/](https://pwn.college/csci476-s2025~29ccaab5/).
+Lecture slides and any reading assignments can be found in the course schedule table. Assignment challenges will be made available throughout the semester at [https://pwn.college/csci476-s2026~a29c3a0e/](https://pwn.college/csci476-s2026~a29c3a0e/).
 
 ## Course Schedule
 
@@ -71,24 +67,32 @@ Please note the schedule may be adjusted during the semester as needed.
 
 ### Classes
 
-Class videos are available from the [class Panopto folder](https://montana.hosted.panopto.com/Panopto/Pages/Sessions/List.aspx?folderID=f378a2ea-7b99-4b89-816c-b2650164e01e).
+Class videos are available from the [class Panopto folder](https://montana.hosted.panopto.com/Panopto/Pages/Sessions/List.aspx?folderID=b9c92ca2-01b8-40e2-9b37-b3ca0053fb1d).
 
 {% include 'includes/table.md' %}
 
 ### <a name="assignments"></a>Assignments
 Name | Description | Posted Date | Checkpoint Due Date | Due Date
 --- | --- | --- | --- | ---
-Assignment 1 | Learning Linux | 2025 Jan 15 | 2025 Jan 22 | 2025 Jan 27
-Assignment 2 | Access Control | 2025 Jan 24 | 2025 Jan 30 | 2025 Jan 30
-Assignment 3 | Talking Web | 2025 Jan 31 | 2025 Feb 07 | 2025 Feb 10
-Assignment 4 | Web Security | 2025 Feb 07 | 2025 Feb 14 | 2025 Feb 24
-Assignment 5 | Network Security | 2025 Feb 24 | 2025 Mar 03 | 2025 Mar 10
-Assignment 6 | Computing 101 | 2025 Mar 10 | 2025 Mar 24 | 2025 Mar 31
-Assignment 7 | Cryptography | 2025 Mar 31 | 2025 Apr 09 | 2025 Apr 16
-Assignment 8 | Reverse Engineering | 2025 Apr 16 | 2025 Apr 23 | 2025 Apr 30
-Assignment 9 | Binary Exploitation | 2025 Apr 30 | 2025 May 08 | 2025 May 08
+Assignment 1 | Learning Linux | 2026 Jan 14 | 2026 Jan 21 | 2026 Jan 26
+Assignment 2 | Access Control | 2026 Jan 23 | 2026 Jan 29 | 2026 Jan 29
+Assignment 3 | Talking Web | 2026 Jan 30 | 2026 Feb 06 | 2026 Feb 09
+Assignment 4 | Web Security | 2026 Feb 06 | 2026 Feb 13 | 2026 Feb 23
+Assignment 5 | Network Security | 2026 Feb 23 | 2026 Mar 02 | 2026 Mar 09
+Assignment 6 | Computing 101 | 2026 Mar 09 | 2026 Mar 23 | 2026 Mar 30
+Assignment 7 | Cryptography | 2026 Mar 30 | 2026 Apr 08 | 2026 Apr 15
+Assignment 8 | Reverse Engineering | 2026 Apr 15 | 2026 Apr 22 | 2026 Apr 29
+Assignment 9 | Binary Exploitation | 2026 Apr 29 | 2026 May 07 | 2026 May 07
 
-Assignments will be available at: [https://pwn.college/csci476-s2025~29ccaab5/](https://pwn.college/csci476-s2025~29ccaab5/).
+Assignments will be available at: [https://pwn.college/csci476-s2026~a29c3a0e/](https://pwn.college/csci476-s2026~a29c3a0e/).
+
+### Exams
+
+Exams will be taken in class and are closed book. A single sheet of paper (no larger in area than A4 paper size, 8.27 in x 11.7 in) of notes is permitted for both exams.
+
+See the class schedule for the date of the midterm exam.
+
+The final exam will be held on Wednesday, May 6 at 4:00&ndash;5:50 PM.
 
 ## Challenge Work Days
 Scheduled classes will be used for both lectures and challenge work days. We will meet on challenge work days in the classroom and the instructor and/or TA will be available to answer questions about challenges.
@@ -104,13 +108,20 @@ When it comes to challenges, you may:
 
 You may **not**:
 
-- Share your code and solutions with other students.
+- Share your code and solutions with others.
 - Obtain a flag on behalf of another student.
 - Submit flags that you did not find.
 
-
 ## Grading
-Grades are based on the completion of assignments. Each assignment contains many specific challenges which you will need to solve by finding and submitting a flag. The assignments are available on the [course's pwn.college dojo](https://pwn.college/csci476-s2025~29ccaab5).
+
+Percentage | Item | Description
+--- | --- | ---
+45% | **Assignments** | Assigned challenge problems organized into modules.
+45% | **Exams** | In-class midterm and final exams will be used to assess your knowledge of topics covered in the course.
+10% | **Attendance** | All students are expected to attend class meetings. Students must attend at least 80% of class meetings in order to receive full credit for attendance.
+
+### Assignments
+Assignment grades are based on the completion of assignment challenges. Each assignment contains many specific challenges which you will need to solve by finding and submitting a flag. The assignments are available on the [course's pwn.college dojo](https://pwn.college/csci476-s2025~29ccaab5).
 
 When you solve a challenge, you will be granted a unique string value which is called a flag. You will submit this flag one the pwn.college site in order to receive credit for solving that challenge.
 
