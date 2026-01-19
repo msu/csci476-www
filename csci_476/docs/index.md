@@ -20,19 +20,19 @@ By the end of this course, students should:
 
 Thank you to Reese Pearsall, Travis Peters, and previous CSCI 476 students that have helped develop this course.
 
-Thank you to Yan Shoshitaishvili, Connor Nelson, and others that developed the *Intro to Cybersecurity* and *CSE 365* [pwn.college](https://pwn.college) dojos. This course makes extensive use of the corresponding challenges and structure.
+Thank you to Yan Shoshitaishvili, Connor Nelson, and others that developed the *Intro to Cybersecurity* and *CSE 365* [pwn.college](https://pwn.college) dojos. This course makes use of the corresponding challenges and structure.
 
 ## Communication
 
 Discord will be used for class discussions outside of the classroom. You will want to join the `#csci-476-computer-security` channel. Please ask general course questions in the course Discord channel. This will provide an opportunity for the instructor, TA, and other classmates to answer and for the response to be shared with all.
 
-Use this link to join the server: [https://discord.gg/FuVs76gYKp](https://discord.gg/FuVs76gYKp).
+Use this link to join the server: [https://discord.gg/rNSdvWSzcJ](https://discord.gg/rNSdvWSzcJ).
 Once you've joined, you'll need to sign up to receive notifications. You can do this by going to the `#role-spam` channel and entering the command: `!join-476`.
 
 The instructor and TA can also be reached by email.
 
-- Prof. Matt Revelle: [matthew.revelle@montana.edu](mailto:matthew.revelle@montana.edu)
-- TA: TBD
+- Instructor: Prof. Matt Revelle ([matthew.revelle@montana.edu](mailto:matthew.revelle@montana.edu))
+- TA: Jacob Tanner ([jacob.tanner@student.montana.edu](mailto:jacob.tanner@student.montana.edu))
 
 ## Readings
 
@@ -49,13 +49,13 @@ Please feel free to schedule an appointment with me outside of those hours.
 
 TA office hours are:
 
-- TBD
+- M: 1410-1510; W: 1510-1610
 
 TA office hours are held at the Student Success Center located at Barnard Hall 259.
 
 ## Equipment
 
-A computer with a web browser and Internet connection capable of accessing [pwn.college](https://pwn.college)'s remote desktop or VS Code interface.
+A computer with a web browser and Internet connection capable of accessing and using [pwn.college](https://pwn.college).
 
 ## Content
 
@@ -74,17 +74,16 @@ Class videos are available from the [class Panopto folder](https://montana.hoste
 ### <a name="assignments"></a>Assignments
 Name | Description | Posted Date | Checkpoint Due Date | Due Date
 --- | --- | --- | --- | ---
-Assignment 1 | Learning Linux | 2026 Jan 14 | 2026 Jan 21 | 2026 Jan 26
-Assignment 2 | Access Control | 2026 Jan 23 | 2026 Jan 29 | 2026 Jan 29
-Assignment 3 | Talking Web | 2026 Jan 30 | 2026 Feb 06 | 2026 Feb 09
-Assignment 4 | Web Security | 2026 Feb 06 | 2026 Feb 13 | 2026 Feb 23
-Assignment 5 | Network Security | 2026 Feb 23 | 2026 Mar 02 | 2026 Mar 09
-Assignment 6 | Computing 101 | 2026 Mar 09 | 2026 Mar 23 | 2026 Mar 30
-Assignment 7 | Cryptography | 2026 Mar 30 | 2026 Apr 08 | 2026 Apr 15
-Assignment 8 | Reverse Engineering | 2026 Apr 15 | 2026 Apr 22 | 2026 Apr 29
-Assignment 9 | Binary Exploitation | 2026 Apr 29 | 2026 May 07 | 2026 May 07
+Assignment 1 | Introduction to pwn.college and Linux | 2026 Jan 14 | 2026 Jan 18 | 2026 Jan 21
+Assignment 2 | Workings of the Web | 2026 Jan 19 | 2026 Jan 25 | 2026 Feb 01
+Assignment 3 | Web Security| 2026 Feb 02 | 2026 Feb 08 | 2026 Feb 15
+Assignment 4 | Computing 101 | 2026 Feb 16 | 2026 Feb 22 | 2026 Mar 01
+Assignment 5 | Reverse Engineering | 2026 Mar 02 | 2026 Mar 08 | 2026 Mar 22
+Assignment 6 | Binary Exploitation | 2026 Mar 23 | 2026 Mar 29 | 2026 Apr 05
+Assignment 7 | Intercepting Communications | 2026 Apr 06 | 2026 Apr 12 | 2026 Apr 19
+Assignment 8 | Cryptography | 2026 Apr 20 | 2026 Apr 26 | 2026 May 03
 
-Assignments will be available at: [https://pwn.college/csci476-s2026~a29c3a0e/](https://pwn.college/csci476-s2026~a29c3a0e/).
+Assignments are available at: [https://pwn.college/csci476-s2026~a29c3a0e/](https://pwn.college/csci476-s2026~a29c3a0e/).
 
 ### Exams
 
@@ -111,6 +110,11 @@ You may **not**:
 - Share your code and solutions with others.
 - Obtain a flag on behalf of another student.
 - Submit flags that you did not find.
+
+## Generative AI Policy
+In this course, you are encouraged to use generative AI to summarize course material and search for answers to specific questions. All uses of generative AI are permitted, but I suggest you use it for targeted support rather than attempt to have it generate all code for challenges.
+
+When requesting help from the instructor or TA, please be open about your use of generative AI. This helps us understand which portions of the project code you have not written.
 
 ## Grading
 
