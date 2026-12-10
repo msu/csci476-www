@@ -1,6 +1,6 @@
 site_name: "CSCI 476: Introduction to Computer Security"
 # site_url: "http://localhost:8080/"
-site_url: "https://cs.montana.edu/revelle/courses/csci476/"
+site_url: "https://cs.montana.edu/revelle/csci476/"
 
 theme:
   name: cinder
@@ -9,14 +9,11 @@ theme:
   disable_footer: true
 
 nav:
-  - Home: 'index.md'
-  - Spring 2027 draft: 'spring-2027/index.md'
+  - Spring 2027: 'index.md'
+  - Spring 2026 archive: 'spring-2026.md'
 
 extra_css:
   - style.css
-
-extra_javascript:
-  - https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js
 
 plugins:
   - search
@@ -24,6 +21,3 @@ plugins:
 
 exclude_docs:
   includes/
-
-markdown_extensions:
-  - mdx_math

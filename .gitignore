@@ -1,5 +1,6 @@
 site/
 *~
 .DS_Store
-csci_476/docs/slides/
+csci_476/docs/slides/*
+!csci_476/docs/slides/*.pdf
 .python-version
