@@ -10,6 +10,7 @@ theme:
 
 nav:
   - Home: 'index.md'
+  - Spring 2027 draft: 'spring-2027/index.md'
 
 extra_css:
   - style.css

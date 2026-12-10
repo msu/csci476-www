@@ -78,10 +78,10 @@ Assignment 1 | Introduction to pwn.college and Linux | 2026 Jan 14 | 2026 Jan 18
 Assignment 2 | Workings of the Web | 2026 Jan 19 | 2026 Jan 25 | 2026 Feb 01
 Assignment 3 | Web Security| 2026 Feb 02 | 2026 Feb 08 | 2026 Feb 15
 Assignment 4 | Computing 101 | 2026 Feb 16 | 2026 Feb 22 | 2026 Mar 01
-Assignment 5 | Reverse Engineering | 2026 Mar 02 | 2026 Mar 08 | 2026 Mar 22
+Assignment 5 | Reverse Engineering | 2026 Mar 02 | 2026 Mar <s>08</s> 15 | 2026 Mar 22
 Assignment 6 | Binary Exploitation | 2026 Mar 23 | 2026 Mar 29 | 2026 Apr 05
-Assignment 7 | Intercepting Communications | 2026 Apr 06 | 2026 Apr 12 | 2026 Apr 19
-Assignment 8 | Cryptography | 2026 Apr 20 | 2026 Apr 26 | 2026 May 03
+Assignment 7 | Intercepting Communication | 2026 Apr 06 | 2026 Apr 12 | 2026 Apr 19
+Assignment 8 | Cryptography | 2026 Apr 20 | 2026 Apr <s>26</s> 27 | 2026 May <s>03</s> 04
 
 Assignments are available at: [https://pwn.college/csci476-s2026~a29c3a0e/](https://pwn.college/csci476-s2026~a29c3a0e/).
 
@@ -129,7 +129,7 @@ Assignment grades are based on the completion of assignment challenges. Each ass
 
 When you solve a challenge, you will be granted a unique string value which is called a flag. You will submit this flag one the pwn.college site in order to receive credit for solving that challenge.
 
-There will be an estimate number of nine total assignments released over time. Each assignment includes both a checkpoint grade and a completion grade. Assignment checkpoints are due a week after the assignment is released and are worth 30% of the overall assignment grade. If you have solved 30% of the assignment challenges, you will receive credit for the checkpoint.
+There will be an estimate number of nine total assignments released over time. Each assignment includes both a checkpoint grade and a completion grade. Assignment checkpoints are generally due a week after the assignment is released and are worth 30% of the overall assignment grade. If you have solved 30% of the assignment challenges, you will receive credit for the checkpoint. You will receive partial credit for checkpoints.
 
 The remaining 70% of the assignment grade is based on overall completion of the challenges. That portion of the grade is computed based on the total number of challenges completed from the total number of challenges in the assignment. E.g., if an assignment includes a total of 60 challenges and you complete 50 of the challenges, you will receive and 83% (50/60) for that portion of your assignment grade. If you earned the checkpoint credit and finished 50/60 challenges overall, your grade for the assignment would be 100\*0.3 (checkpoint) + 83\*0.7 (completion) = 88.1.
 
@@ -147,9 +147,7 @@ The remaining 70% of the assignment grade is based on overall completion of the 
 - 60: D-
 
 ## Late Assignment Policy
-Assignments are due end-of-day in the [Anywhere on Earth (AoE)](https://time.is/Anywhere_on_Earth) time zone for the posted due date. Before March 9, Mountain Time is 5 hours behind AoE; after March 9, Mountain Time is 6 hours behind AoE. If an assignment is due end-of-day March 1 AoE, then it is due the next day (March 2) at 4:59 AM Mountain Time. If it is due end-of-day March 20 AoE, then it is due the next day (March 21) at 5:59 AM Mountain Time.
-
-Challenges can be completed after the due date but will receive a 50% late penalty.
+Challenges can be completed after the due date but will receive a late penalty of up to 25%. For each day late, up to five days, a 5% penalty will be applied to the challenge. For example, a challenge solved a day late is only worth 95%, but a challenge solved five (or more) days later would only be worth 75%.
 
 ## Academic Misconduct
 Academic integrity is critical in education and scientific research.
