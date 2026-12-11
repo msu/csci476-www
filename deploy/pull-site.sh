@@ -2,7 +2,7 @@
 set -euo pipefail
 umask 022
 
-archive_url="${CSCI476_ARCHIVE_URL:-https://msu.github.io/csci-476/csci476-site.tar.gz}"
+archive_url="${CSCI476_ARCHIVE_URL:-https://msu.github.io/csci476-www/csci476-site.tar.gz}"
 : "${CSCI476_DEST_DIR:?Set CSCI476_DEST_DIR to the server directory for /revelle/csci476}"
 dest="$CSCI476_DEST_DIR"
 

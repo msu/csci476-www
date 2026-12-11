@@ -4,7 +4,7 @@ This follows the CSCI 591 setup. GitHub Actions publishes the site to GitHub Pag
 
 ## GitHub Pages
 
-1. Use a GitHub repository for this website, for example `msu/csci-476`. The repository root is `website/csci_476` in the course workspace.
+1. The website repository is [msu/csci476-www](https://github.com/msu/csci476-www). Its root is `website/csci_476` in the course workspace.
 2. In repository **Settings → Pages**, set the source to **GitHub Actions**.
 3. Push `main` and check **Actions → Deploy CSCI 476 website**. GitHub shows the Pages URL in the deployment job. Confirm that `deploy-version.txt` and `csci476-site.tar.gz.sha256` are accessible there without signing in, since the MSU pull script uses anonymous HTTPS.
 
@@ -20,7 +20,7 @@ Run once manually, using the actual MSU destination.
 CSCI476_DEST_DIR=/absolute/path/www/csci476 bash /absolute/path/pull-site.sh
 ```
 
-If the GitHub Pages repository differs from `msu/csci-476`, set `CSCI476_ARCHIVE_URL` to the actual Pages URL ending in `/csci476-site.tar.gz`. Once the site and version file load from the MSU URL, add a separate entry alongside the CSCI 591 job. This example checks every 15 minutes.
+The script defaults to the [CSCI 476 Pages archive](https://msu.github.io/csci476-www/csci476-site.tar.gz). If Pages uses a different URL, set `CSCI476_ARCHIVE_URL` to the full archive URL. Once the site and version file load from the MSU URL, add a separate entry alongside the CSCI 591 job. This example checks every 15 minutes.
 
 ```cron
 */15 * * * * CSCI476_DEST_DIR=/absolute/path/www/csci476 /bin/bash /absolute/path/pull-site.sh >> /absolute/path/csci476-deploy.log 2>&1
